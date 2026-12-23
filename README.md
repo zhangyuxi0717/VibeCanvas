@@ -166,3 +166,24 @@ npm run trial           # 临时给别人看：Cloudflare 隧道 + 生产配置�
 健康检查：`/healthz` 只表示进程活着；`/readyz` 会检查静态产物、数据目录和数据库，返回 503 时不要接流量。
 
 
+
+## NEON-GEN / Next.js 终端前端
+
+新版源码位于 `app/` 和 `components/`，使用 Next.js、Tailwind CSS、Lucide React。旧版 HTML 保留，后端 API 和本地作品结构沿用。
+
+启动新版（两个终端）：
+
+```powershell
+# 终端一：API，默认端口 3006
+npm run start:api
+
+# 终端二：生产前端，端口 3010
+npm run build
+npm run start:terminal
+```
+
+访问 http://127.0.0.1:3010/ 。开发前端可使用 `npm run dev:terminal`。如果 3006 已有原后端运行，无需重复启动。API 端口可通过 `API_PORT` 修改；同时将 `BACKEND_URL` 设置为对应地址并重新构建前端。生产部署必须配置正确的 APP_ORIGIN 和 BACKEND_URL。
+
+新版界面请编辑 `components/Terminal.jsx` 和 `app/globals.css`，不再编辑 HTML 来修改新版。旧构建命令保留为 `npm run build:legacy`（会重建 public 目录，不与新版构建同时运行）。
+
+验证：`npm test`；运行新版后执行 `node scripts/check-terminal.cjs`，检查三卡片、在线状态、上传入口、微调、PNG 下载和手机横向溢出。该浏览器检查不调用付费模型；模型服务和 Supabase 需要另行验证。切换到不同端口属于不同浏览器来源，旧端口的 IndexedDB 作品不会自动显示在新端口，请保留旧端口数据。
