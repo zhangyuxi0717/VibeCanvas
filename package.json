@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "next build",
     "dev": "node --env-file=.env.development server.js",
     "start": "node --env-file=.env server.js",
     "start:prod": "node --env-file=.env.production server.js",
@@ -16,9 +16,17 @@
     "e2e": "node scripts/e2e.mjs",
     "check:ui": "node scripts/resilience.mjs",
     "test": "node --test server.test.js image-service.test.js comfyui-service.test.js work-library.test.js cloud-store.test.js image-prompts.test.js config.test.js cloud-backup.test.js trial-guard.test.js billing.test.js http-security.test.js",
-    "test:env": "node --env-file=.env.test --test server.test.js image-service.test.js comfyui-service.test.js work-library.test.js cloud-store.test.js image-prompts.test.js config.test.js cloud-backup.test.js trial-guard.test.js billing.test.js http-security.test.js"
+    "test:env": "node --env-file=.env.test --test server.test.js image-service.test.js comfyui-service.test.js work-library.test.js cloud-store.test.js image-prompts.test.js config.test.js cloud-backup.test.js trial-guard.test.js billing.test.js http-security.test.js",
+    "build:legacy": "node scripts/build.mjs",
+    "dev:terminal": "next dev -p 3010",
+    "start:terminal": "next start -p 3010",
+    "start:api": "node --env-file=.env scripts/start-api.js"
   },
   "dependencies": {
+    "autoprefixer": "^10.6.2",
+    "lucide-react": "^0.468.0",
+    "next": "^15.5.29",
+    "postcss": "^8.5.32",
     "sharp": "^0.34.5"
   },
   "devDependencies": {

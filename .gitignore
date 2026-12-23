@@ -23,3 +23,11 @@ ComfyUI-portable/
 *.jpeg
 *.webp
 
+.next/
+terminal-run.err
+terminal-api.err
+
+# Python 字节码与 Supabase CLI 本地关联信息
+__pycache__/
+*.pyc
+supabase/.temp/
