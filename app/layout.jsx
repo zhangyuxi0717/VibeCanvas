@@ -1,0 +1,1 @@
+import './globals.css';export const metadata={title:'NEON-GEN — Creative Terminal',description:'多模态创意终端'};export default function RootLayout({children}){return <html lang="zh-CN"><body>{children}</body></html>}

@@ -1,0 +1,1 @@
+process.env.PORT=process.env.API_PORT||'3006';const{createApp,loadConfig}=require('../server');const config=loadConfig();if(config.errors.length)throw Error(config.errors.join('; '));const app=createApp({},config);app.listen(config.port,config.host,()=>console.log('VibeCanvas API: http://'+config.host+':'+config.port));
