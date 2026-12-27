@@ -1,4 +1,6 @@
-* 9178035 2026-12-23 23:27:01 +0800  (HEAD -> master, origin/master, origin/HEAD) chore(repo): 移除路演 PPT 文件
+* 3e8c16b 2026-12-27 11:44:24 +0800  (HEAD -> master, origin/master, origin/HEAD) docs(contest): 补充演示视频 Release 附件文件名说明
+* 5ae0d28 2026-12-27 11:35:42 +0800  docs(contest): 添加参赛提交材料
+* 9178035 2026-12-23 23:27:01 +0800  chore(repo): 移除路演 PPT 文件
 * b76e56c 2026-12-23 17:06:49 +0800  chore(repo): 移除内部提交核对清单
 * e89b58e 2026-12-23 17:06:49 +0800  docs(readme): 补充 Next.js 终端启动说明
 * 3be1b35 2026-12-23 17:06:49 +0800  docs(deck): 添加答辩演示文稿生成脚本
